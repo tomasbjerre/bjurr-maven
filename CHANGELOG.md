@@ -1,3 +1,21 @@
+## 1.3.0 (2026-11-30)
+
+### Features
+
+-  use git-scm-maven-plugin to manage the <scm> section ([5acf9](https://github.com/tomasbjerre/bjurr-maven/commit/5acf9787f19cc59) Tomas Bjerre)  
+
+### Dependency updates
+
+- git scm maven plugin 1.0.0 ([1acf7](https://github.com/tomasbjerre/bjurr-maven/commit/1acf70c4a509c96) Tomas Bjerre)  
+- update dependency org.codehaus.mojo:flatten-maven-plugin to v1.10.0 (#44) ([6ba99](https://github.com/tomasbjerre/bjurr-maven/commit/6ba990234e6e399) renovate[bot])  
+- update dependency org.codehaus.plexus:plexus-utils to v4.2.0 (#40) ([90db8](https://github.com/tomasbjerre/bjurr-maven/commit/90db88baa7f24f6) renovate[bot])  
+- update dependency org.apache.maven:maven-plugin-api to v3.10.2 (#43) ([4c708](https://github.com/tomasbjerre/bjurr-maven/commit/4c708090a8a4237) renovate[bot])  
+- update dependency org.apache.maven:maven-core to v3.10.2 (#42) ([016f8](https://github.com/tomasbjerre/bjurr-maven/commit/016f8b8ad048302) renovate[bot])  
+- update dependency maven to v3.10.2 (#41) ([9dd6f](https://github.com/tomasbjerre/bjurr-maven/commit/9dd6fa317a6451c) renovate[bot])  
+- update dependency org.apache.maven:maven-plugin-api to v3.10.1 (#39) ([e8b65](https://github.com/tomasbjerre/bjurr-maven/commit/e8b65bb63437e52) renovate[bot])  
+- update dependency org.apache.maven:maven-core to v3.10.1 (#38) ([7a740](https://github.com/tomasbjerre/bjurr-maven/commit/7a740283b525450) renovate[bot])  
+- update dependency maven to v3.10.1 (#37) ([25e27](https://github.com/tomasbjerre/bjurr-maven/commit/25e275626191aba) renovate[bot])  
+- update dependency org.codehaus.mojo:flatten-maven-plugin to v1.9.0 (#36) ([ce434](https://github.com/tomasbjerre/bjurr-maven/commit/ce434c475ba2223) renovate[bot])  
 ## 1.2.4 (2026-10-27)
 
 ### Dependency updates
