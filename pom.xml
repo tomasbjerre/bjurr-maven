@@ -83,7 +83,7 @@
     <pmd.version>3.28.0</pmd.version>
     <checkstyle.version>3.6.0</checkstyle.version>
     <violations.version>3.3.0</violations.version>
-    <git-scm.version>0.0.2</git-scm.version>
+    <git-scm.version>1.0.0</git-scm.version>
     <gpg.version>3.2.8</gpg.version>
     <flatten.version>1.10.0</flatten.version>
 
