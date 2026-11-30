@@ -14,6 +14,12 @@ You may want to use the [Maven wrapper](https://maven.apache.org/wrapper/):
 
 ## Show updates
 
+Projects using these parents print the dependencies that can be updated at the end of every
+local build, using [update-versions-maven-plugin](https://github.com/tomasbjerre/update-versions-maven-plugin).
+Skip it with `-DupdateVersions.skip=true`.
+
+Or, with versions-maven-plugin:
+
 ```sh
 ./mvnw versions:display-dependency-updates
 ./mvnw versions:display-plugin-updates
