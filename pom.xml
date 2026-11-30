@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>se.bjurr.maven</groupId>
@@ -32,6 +33,7 @@
   </modules>
 
   <scm>
+    <connection>scm:git:https://github.com/tomasbjerre/bjurr-maven.git</connection>
     <developerConnection>scm:git:git@github.com:tomasbjerre/bjurr-maven.git</developerConnection>
     <tag>HEAD</tag>
     <url>https://github.com/tomasbjerre/bjurr-maven</url>
@@ -81,6 +83,7 @@
     <pmd.version>3.28.0</pmd.version>
     <checkstyle.version>3.6.0</checkstyle.version>
     <violations.version>3.3.0</violations.version>
+    <git-scm.version>0.0.2</git-scm.version>
     <gpg.version>3.2.8</gpg.version>
     <flatten.version>1.10.0</flatten.version>
 
@@ -123,17 +126,17 @@
         <executions>
           <execution>
             <id>flatten</id>
-            <phase>process-resources</phase>
             <goals>
               <goal>flatten</goal>
             </goals>
+            <phase>process-resources</phase>
           </execution>
           <execution>
             <id>flatten.clean</id>
-            <phase>clean</phase>
             <goals>
               <goal>clean</goal>
             </goals>
+            <phase>clean</phase>
           </execution>
         </executions>
       </plugin>
@@ -272,6 +275,18 @@
           <failOnViolation>false</failOnViolation>
           <failsOnError>false</failsOnError>
         </configuration>
+      </plugin>
+      <plugin>
+        <groupId>se.bjurr.maven</groupId>
+        <artifactId>git-scm-maven-plugin</artifactId>
+        <version>${git-scm.version}</version>
+        <executions>
+          <execution>
+            <goals>
+              <goal>check</goal>
+            </goals>
+          </execution>
+        </executions>
       </plugin>
       <plugin>
         <groupId>se.bjurr.violations</groupId>
