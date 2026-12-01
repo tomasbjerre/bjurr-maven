@@ -33,7 +33,7 @@
   </modules>
 
   <scm>
-    <connection>scm:git:https://github.com/tomasbjerre/bjurr-maven.git</connection>
+    <connection>scm:git:git@github.com:tomasbjerre/bjurr-maven.git</connection>
     <developerConnection>scm:git:git@github.com:tomasbjerre/bjurr-maven.git</developerConnection>
     <tag>HEAD</tag>
     <url>https://github.com/tomasbjerre/bjurr-maven</url>
