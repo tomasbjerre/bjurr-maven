@@ -1,3 +1,24 @@
+## 1.4.0 (2026-12-02)
+
+### Features
+
+-  show updatable dependencies at the end of the build ([0ac52](https://github.com/tomasbjerre/bjurr-maven/commit/0ac52ab3e0c7652) Claude)  
+
+### Dependency updates
+
+- update dependency com.spotify.fmt:fmt-maven-plugin to v2.29 (#46) ([3e4ec](https://github.com/tomasbjerre/bjurr-maven/commit/3e4ec18e87129e6) renovate[bot])  
+- bump update-versions-maven-plugin to 0.2.1 ([c554c](https://github.com/tomasbjerre/bjurr-maven/commit/c554c34e866fd20) Tomas Bjerre)  
+- bump violations-maven-plugin to 3.4.2, flatten-maven-plugin to 1.10.1 ([88e9f](https://github.com/tomasbjerre/bjurr-maven/commit/88e9f75d825571a) Tomas Bjerre)  
+- pin fmt 2.28 and update-versions-maven-plugin 0.2.0 ([49654](https://github.com/tomasbjerre/bjurr-maven/commit/496542bf908c4a1) Tomas Bjerre)  
+### Other changes
+
+**Merge pull request #45 from tomasbjerre/feat/update-versions-maven-plugin**
+
+* feat: show updatable dependencies at the end of the build 
+
+[76674](https://github.com/tomasbjerre/bjurr-maven/commit/76674e36c437186) Tomas Bjerre *2026-11-30 19:25:05*
+
+
 ## 1.3.0 (2026-11-30)
 
 ### Features
