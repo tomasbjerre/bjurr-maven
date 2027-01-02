@@ -1,3 +1,10 @@
+## 1.4.1 (2026-12-19)
+
+### Dependency updates
+
+- update dependency maven to v3.10.3 (#49) ([71793](https://github.com/tomasbjerre/bjurr-maven/commit/717930a6db76359) renovate[bot])  
+- update dependency org.codehaus.plexus:plexus-utils to v4.3.0 (#48) ([fd8e8](https://github.com/tomasbjerre/bjurr-maven/commit/fd8e8a3c2c1c16e) renovate[bot])  
+- update dependency se.bjurr.updateversions:update-versions-maven-plugin to v0.2.2 (#47) ([b876d](https://github.com/tomasbjerre/bjurr-maven/commit/b876d2791238a27) renovate[bot])  
 ## 1.4.0 (2026-12-02)
 
 ### Features
